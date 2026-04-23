@@ -1,0 +1,16 @@
+﻿.venv/
+.vscode/
+__pycache__/
+*.pyc
+
+# Large model binaries
+Model/*.pkl
+outputs/**/*.pkl
+outputs/autogluon_predictor/
+
+# Optional logs/artifacts
+outputs/*.txt
+
+# OS/editor
+.DS_Store
+Thumbs.db

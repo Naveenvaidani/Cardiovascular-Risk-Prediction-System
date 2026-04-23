@@ -1,0 +1,37 @@
+{
+  "deployed_model": "AutoGluonFinalDecision",
+  "deployed_bundle": "ensemble_model.pkl",
+  "model_folder_bundle": "ensemble_model.pkl",
+  "auto_best_model": "GradientBoosting",
+  "auto_best_auc": 0.977032,
+  "feature_columns": [
+    "age_years",
+    "height",
+    "weight",
+    "BMI",
+    "ap_hi",
+    "ap_lo",
+    "cholesterol",
+    "gluc",
+    "smoke",
+    "alco",
+    "active",
+    "is_hypertensive",
+    "pulse_pressure",
+    "MAP",
+    "risk_factors",
+    "risk_score"
+  ],
+  "architecture": {
+    "extractor": "LogisticRegression",
+    "experts": [
+      "RandomForest",
+      "GradientBoosting"
+    ],
+    "final_decider": "AutoGluonFinalDecision",
+    "ensemble_weights": {
+      "rf": 0.6,
+      "gb": 0.4
+    }
+  }
+}
